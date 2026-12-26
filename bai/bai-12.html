@@ -415,18 +415,18 @@ const LISTEN = [{
  ten:['井底之蛙','Jǐng dǐ zhī wā','Ếch ngồi đáy giếng'],
  yNghia:'Chỉ nhìn thấy một góc nhỏ mà tưởng mình biết hết. Muốn biết nhiều thì phải ra ngoài nhìn, chịu nghe người khác.',
  lines:[
-  ['A','一只青蛙在井里。'],
-  ['A','它在井里看天，它觉得天很小。'],
-  ['A','一天，一只小鸟来了。'],
+  ['A','井里有一只青蛙。'],
+  ['A','它在井里看天，觉得天很小。'],
+  ['A','有一天，来了一只小鸟。'],
   ['A','小鸟说：“外边的天非常大！”'],
-  ['A','青蛙说：“不对，天有点儿小。我在这里看天，我知道。”'],
-  ['A','小鸟说：“你来外边看看吧！”青蛙说：“我不去，井里很好。”']
+  ['A','青蛙说：“不对，天很小。我天天在这里看天，我知道。”'],
+  ['A','小鸟说：“你来外边看看吧！”青蛙说：“我不去，我觉得井里很好。”']
  ],
  qs:[
   {n:4, s:'青蛙觉得天很小。', ok:true,
    w:'Câu 2: 它觉得天很小.'},
   {n:5, s:'青蛙去外边看天了。', ok:false,
-   w:'Câu cuối: 我不去，井里很好 — ếch không chịu ra ngoài.'}
+   w:'Câu cuối: 我不去，我觉得井里很好 — ếch không chịu ra ngoài.'}
  ]
 },{
  label:'Bài nghe 2 · Chuyện ở Trung Quốc',
@@ -438,9 +438,9 @@ const LISTEN = [{
   ['A','我是越南人，今年在中国学习中文。'],
   ['A','这里的冬天非常冷。昨天下雪了，我生病了。'],
   ['A','我去医院看病。我问医生：“我要吃药吗？”'],
-  ['A','医生说：“你多喝热水吧。”'],
+  ['A','医生说：“你多喝热水，多休息吧。”'],
   ['A','我的中国朋友也说：“多喝热水！”'],
-  ['A','很多中国人觉得，生病的时候喝热水很好。']
+  ['A','很多中国人觉得，生病的时候多喝热水很好。']
  ],
  qs:[
   {n:6, ask:'医生说“我”要做什么？',
@@ -504,10 +504,10 @@ const CHATS = [
      {z:'太好了，谢谢医生！',   ok:true,  note:'Đúng.', to:'d'},
      {z:'太好，谢谢医生！',     ok:false, note:'太 đi cặp với 了: 太好了.', to:'d'},
      {z:'很太好了，谢谢医生！', ok:false, note:'太 và 很 chỉ chọn một.', to:'d'}]},
-   d:{them:'不客气。你家里有热水吗？', picks:[
-     {z:'有，我再回家后喝。', ok:false, note:'再 đứng ngay TRƯỚC động từ của việc sau: 回家后再喝.', to:null},
-     {z:'有，我回家后再喝。', ok:true,  note:'Đúng: việc trước (回家后) + 再 + việc sau.', to:null},
-     {z:'有，我回家后喝再。', ok:false, note:'再 là phó từ, đứng TRƯỚC động từ: 再喝.', to:null}]}
+   d:{them:'不客气。回家多喝一点儿热水吧。', picks:[
+     {z:'好，我再回家后喝。', ok:false, note:'再 đứng ngay TRƯỚC động từ của việc sau: 回家后再喝.', to:null},
+     {z:'好，我回家后再喝。', ok:true,  note:'Đúng: việc trước (回家后) + 再 + việc sau.', to:null},
+     {z:'好，我回家后喝再。', ok:false, note:'再 là phó từ, đứng TRƯỚC động từ: 再喝.', to:null}]}
   },
   done:'Đi khám bệnh: 有点儿 + tính từ · 没去 (không 了) · 太好了 · 回家后再 + V.'}
 ];

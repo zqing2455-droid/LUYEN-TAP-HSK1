@@ -420,7 +420,7 @@ const LISTEN = [{
   ['A','他没有下水找剑。他在船上写了一个字，说：“我的剑在这个字下边。”'],
   ['A','船到了，他看了一下那个字，在那儿下水找剑。'],
   ['A','他没找到剑。'],
-  ['A','有些人看见了，都说：“船开了，剑还在这个字下边吗？”']
+  ['A','有些人看见了，都说：“船开了，剑还会在这个字下边吗？”']
  ],
  qs:[
   {n:4, s:'他在船上写了一个字。', ok:true,
@@ -432,24 +432,24 @@ const LISTEN = [{
  label:'Bài nghe 2 · Chuyện ở Trung Quốc',
  audio:'audio-bai-14/nghe-2.mp3', story:true,
  ten:['广场舞','Guǎngchǎngwǔ','Nhảy ở quảng trường'],
- gloss:[['跳','tiào','nhảy'],['跳舞','tiàowǔ','nhảy múa'],['一起','yìqǐ','cùng nhau'],['广场舞','guǎngchǎngwǔ','nhảy ở quảng trường']],
+ gloss:[['跳 · 跳舞','tiào · tiàowǔ','nhảy · nhảy múa'],['阿姨','āyí','cô, dì (gọi phụ nữ trung niên)'],['一起','yìqǐ','cùng nhau'],['广场舞','guǎngchǎngwǔ','nhảy ở quảng trường']],
  biet:'广场舞: buổi tối các cô, các bà Trung Quốc mở nhạc, nhảy theo nhóm ở quảng trường, sân trường, công viên.',
  lines:[
   ['A','晚上七点，我在房间里看书。'],
-  ['A','我听见外边有人唱歌，我去看了一下。'],
-  ['A','学校前边有很多人，她们都在跳舞。'],
-  ['A','有些女士五十岁，有些六十岁。'],
-  ['A','她们说：“来！和我们一起跳吧！”我和她们跳了四十分钟。'],
-  ['A','这是广场舞。在中国，很多人晚上跳广场舞。']
+  ['A','我听见外边有人唱歌，去外边看了一下。'],
+  ['A','学校前边有很多阿姨，她们都在跳舞。'],
+    ['A','一个阿姨对我说：“来！和我们一起跳吧！”'],
+  ['A','我和她们跳了四十分钟。'],
+  ['A','这是广场舞。在中国，很多阿姨晚上都跳广场舞。']
  ],
  qs:[
   {n:6, ask:'学校前边的人在做什么？',
-   need:[{lbl:'跳舞', any:['跳'], tip:'Nghe lại câu 3: 她们都在⋯⋯.'}],
+   need:[{lbl:'跳舞', any:['跳'], tip:'Nghe lại câu 3: 学校前边有很多阿姨，她们都在⋯⋯.'}],
    avoid:[{re:'^(?!.*跳).*唱歌', w:'Tiếng hát là nhạc mở để nhảy; các cô ở trước trường đang 跳舞.'},
           {re:'^(?!.*跳).*看书', w:'看书 là việc "tôi" làm trong phòng.'}],
    model:'她们在跳舞。',
    why:'Bẫy: 听见有人唱歌 (nghe tiếng hát) ↔ 她们都在跳舞 (việc họ làm).',
-   more:'跳舞。 · 她们都在跳舞。 · 她们在跳广场舞。 · 在跳广场舞。'}
+   more:'跳舞。 · 她们都在跳舞。 · 她们在跳广场舞。 · 阿姨们在跳舞。'}
  ]
 }];
 
@@ -473,7 +473,7 @@ const PICKQ = [
    {z:'不是，我们都不是中国人。', ok:true,  w:'Đúng: nhóm người + 都 + 不 + 是.'},
    {z:'不是，我们都没是中国人。', ok:false, w:'是 phủ định bằng 不, không bao giờ dùng 没.'}
   ]},
- {n:10, dlg:[['A','火车开后，同学们做什么了？'],['B',null]],
+ {n:10, dlg:[['A','在火车上，同学们做什么了？'],['B',null]],
   opts:[
    {z:'有些人在看书，有些人睡觉了。',     ok:true,  w:'Đúng: 有些人⋯⋯，有些人⋯⋯ = có người …, có người ….'},
    {z:'有些的人在看书，有些的人睡觉了。', ok:false, w:'有些 đi thẳng với danh từ, không chen 的.'},
@@ -492,7 +492,7 @@ const CHATS = [
  {n:12, title:'', who:'王老师', sit:null,
   start:'a',
   nodes:{
-   a:{them:'你们会说汉语了，也会写汉字了吗？', picks:[
+   a:{them:'你们会说汉语了，汉字也会写了吗？', picks:[
      {z:'我们会都写了。',   ok:false, note:'都 đứng TRƯỚC 会: 都会写.', to:'b'},
      {z:'我们都会写了。',   ok:true,  note:'Đúng.', to:'b'},
      {z:'我们都会写了吗。', ok:false, note:'Câu trả lời không dùng 吗.', to:'b'}]},
