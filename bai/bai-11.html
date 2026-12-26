@@ -434,22 +434,22 @@ const LISTEN = [{
  label:'Bài nghe 2 · Chuyện ở Trung Quốc',
  audio:'audio-bai-11/nghe-2.mp3', story:true,
  ten:['晚上的外卖','Wǎnshang de wàimài','Đồ ăn gọi giao buổi tối'],
- gloss:[['外卖','wàimài','đồ ăn gọi giao tận nơi'],['用','yòng','dùng'],['送','sòng','đưa, giao (送外卖的人: người giao đồ ăn)'],['快','kuài','nhanh']],
+ gloss:[['外卖 · 点外卖 · 外卖员','wàimài · diǎn wàimài · wàimàiyuán','đồ ăn giao tận nơi · gọi đồ ăn (点: gọi món) · người giao đồ ăn'],['用','yòng','dùng'],['送到','sòngdào','giao tới, đưa tới'],['快','kuài','nhanh']],
  biet:'Ở Trung Quốc gọi đồ ăn qua điện thoại (外卖) rất phổ biến, đêm khuya vẫn gọi được, thường chỉ 20–30 phút là tới.',
  lines:[
-  ['A','晚上十一点，弟弟还没睡觉，他正在房间里学习呢。'],
+  ['A','晚上十一点，弟弟还没睡觉，他在房间里学习呢。'],
   ['A','他想吃东西，家里没有吃的。'],
-  ['A','他用手机买外卖，他要包子和牛奶。'],
-  ['A','二十分钟后，送外卖的人到我们家。'],
+  ['A','他用手机点外卖，点了包子和牛奶。'],
+  ['A','二十分钟后，外卖员送到我们家。'],
   ['A','弟弟说：“谢谢！在中国，外卖真快！”']
  ],
  qs:[
-  {n:6, ask:'弟弟什么时候买外卖？',
+  {n:6, ask:'弟弟什么时候点外卖？',
    need:[{lbl:'晚上十一点', any:['十一点','11点'], tip:'Nghe lại câu 1: 晚上⋯⋯点，弟弟还没睡觉.'}],
-   avoid:[{re:'^(?!.*十一点).*二十分钟', w:'二十分钟后 là lúc người giao đồ ăn tới, không phải lúc em trai gọi đồ.'}],
-   model:'他晚上十一点买外卖。',
+   avoid:[{re:'^(?!.*十一点).*二十分钟', w:'二十分钟后 là lúc 外卖员 giao tới, không phải lúc em trai gọi đồ.'}],
+   model:'晚上十一点。',
    why:'Hỏi 什么时候 → trả lời bằng thời điểm: 晚上十一点. Bẫy: 二十分钟后 (lúc đồ ăn tới).',
-   more:'晚上十一点。 · 十一点。 · 弟弟晚上十一点买外卖。'}
+   more:'十一点。 · 他晚上十一点点外卖。 · 弟弟晚上十一点点外卖。'}
  ]
 }];
 
